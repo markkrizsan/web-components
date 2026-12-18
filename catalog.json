@@ -226,6 +226,232 @@
       "rank": 25,
       "tag": "studio-motion",
       "description": "Cycle phrases with animated typography. Keep the main proposition in static copy."
+    },
+    {
+      "slug": "lenis",
+      "url": "https://www.framer.com/marketplace/components/lenis/",
+      "title": "Lenis",
+      "creator": "darkroom.engineering",
+      "rank": 26,
+      "tag": "studio-smooth",
+      "description": "Jump between chapters with smooth anchor scrolling and a reading progress meter."
+    },
+    {
+      "slug": "push-menu-navigation",
+      "url": "https://www.framer.com/marketplace/components/push-menu-navigation/",
+      "title": "Push Menu Navigation",
+      "creator": "Daniyal Habib",
+      "rank": 27,
+      "tag": "studio-push",
+      "description": "Slide the content aside to expose a side menu without covering the current page."
+    },
+    {
+      "slug": "scroll-cards",
+      "url": "https://www.framer.com/marketplace/components/scroll-cards/",
+      "title": "Scroll Cards",
+      "creator": "Ayush Apte",
+      "rank": 30,
+      "tag": "studio-story",
+      "description": "Pin one message while incoming cards take its place as the visitor scrolls."
+    },
+    {
+      "slug": "pocket-pet",
+      "url": "https://www.framer.com/marketplace/components/pocket-pet/",
+      "title": "Pocket Pet",
+      "creator": "Orion Studio",
+      "rank": 32,
+      "tag": "studio-pet",
+      "description": "Give a small character pointer tracking and a playful click response."
+    },
+    {
+      "slug": "theme-aware-3d-model",
+      "url": "https://www.framer.com/marketplace/components/theme-aware-3d-model/",
+      "title": "Theme-Aware 3D Model",
+      "creator": "Blue Jackson",
+      "rank": 33,
+      "tag": "studio-model",
+      "description": "Orbit and zoom a lit 3D mesh that adapts to light and dark themes."
+    },
+    {
+      "slug": "auto-scroll-carouse",
+      "url": "https://www.framer.com/marketplace/components/auto-scroll-carouse/",
+      "title": "Auto Scroll Carouse",
+      "creator": "Quzmo Studios ™",
+      "rank": 34,
+      "tag": "studio-film",
+      "description": "Scrub a horizontal filmstrip with scroll progress instead of paging through slides."
+    },
+    {
+      "slug": "interactive-halftone",
+      "url": "https://www.framer.com/marketplace/components/interactive-halftone/",
+      "title": "Interactive Halftone",
+      "creator": "Saadat Ali",
+      "rank": 37,
+      "tag": "studio-halftone",
+      "description": "Turn image luminance into a dot relief with pointer-driven depth."
+    },
+    {
+      "slug": "3d-rolodex-carousel",
+      "url": "https://www.framer.com/marketplace/components/3d-rolodex-carousel/",
+      "title": "3D Rolodex Carousel",
+      "creator": "Josep de Villaret Pons i Mataró",
+      "rank": 41,
+      "tag": "studio-rolodex",
+      "description": "Flip through an upright file of indexed cards around a bottom hinge."
+    },
+    {
+      "slug": "3d-fisheye-gallery",
+      "url": "https://www.framer.com/marketplace/components/3d-fisheye-gallery/",
+      "title": "3D Fisheye Gallery",
+      "creator": "Ameva",
+      "rank": 42,
+      "tag": "studio-fisheye",
+      "description": "Explore a tiled media wall through a distorting lens."
+    },
+    {
+      "slug": "gallerystack",
+      "url": "https://www.framer.com/marketplace/components/gallerystack/",
+      "title": "GalleryStack",
+      "creator": "Devique Studio",
+      "rank": 43,
+      "tag": "studio-shuffle",
+      "description": "Send the top photo to the back of a loose stack with a click."
+    },
+    {
+      "slug": "dynamic-masonry-cms",
+      "url": "https://www.framer.com/marketplace/components/dynamic-masonry-cms/",
+      "title": "Dynamic Masonry CMS",
+      "creator": "Oddframe",
+      "rank": 44,
+      "tag": "studio-masonry",
+      "description": "Pack varied image proportions into balanced columns without cropping every tile alike."
+    },
+    {
+      "slug": "veylith",
+      "url": "https://www.framer.com/marketplace/components/veylith/",
+      "title": "Veylith",
+      "creator": "Gennady Muzych",
+      "rank": 46,
+      "tag": "studio-cutout",
+      "description": "Change a full-bleed photograph through a curved wipe with a matching cutout caption card."
+    },
+    {
+      "slug": "video-slide-show",
+      "url": "https://www.framer.com/marketplace/components/video-slide-show/",
+      "title": "Video Slide Show",
+      "creator": "Dean Ira",
+      "rank": 47,
+      "tag": "studio-reels",
+      "description": "Browse short portrait videos and control playback of the active clip."
+    },
+    {
+      "slug": "dithering-hover",
+      "url": "https://www.framer.com/marketplace/components/dithering-hover/",
+      "title": "Dithering Hover",
+      "creator": "anavy",
+      "rank": 48,
+      "tag": "studio-dither",
+      "description": "Sweep an ordered dither across a photograph under the pointer."
+    },
+    {
+      "slug": "eye-follow-button",
+      "url": "https://www.framer.com/marketplace/components/eye-follow-button/",
+      "title": "Eye Follow Button",
+      "creator": "Aathif Thajudeen",
+      "rank": 50,
+      "tag": "studio-eyes",
+      "description": "Guide attention with a pair of eyes that follow the pointer inside an action link."
+    },
+    {
+      "slug": "lanyard-pass",
+      "url": "https://www.framer.com/marketplace/components/lanyard-pass/",
+      "title": "Lanyard Pass",
+      "creator": "BuiltByKern",
+      "rank": 51,
+      "tag": "studio-pass",
+      "description": "Drag a hanging credential and release it to see it swing and settle."
+    },
+    {
+      "slug": "crumpledpaper-reveal",
+      "url": "https://www.framer.com/marketplace/components/crumpledpaper-reveal/",
+      "title": "CrumpledPaper Reveal",
+      "creator": "Matt",
+      "rank": 52,
+      "tag": "studio-crumple",
+      "description": "Unfold a photograph from a compact paper shape."
+    },
+    {
+      "slug": "prism-service-card",
+      "url": "https://www.framer.com/marketplace/components/prism-service-card/",
+      "title": "Prism Service Card",
+      "creator": "Frame Native",
+      "rank": 58,
+      "tag": "studio-prism",
+      "description": "Rotate strips of a service tile together to reveal its reverse face."
+    },
+    {
+      "slug": "scaling-square-grid",
+      "url": "https://www.framer.com/marketplace/components/scaling-square-grid/",
+      "title": "Scaling Square Grid",
+      "creator": "Adam Thelet",
+      "rank": 63,
+      "tag": "studio-squares",
+      "description": "Lay a responsive square construction grid behind a composition, with adjustable columns."
+    },
+    {
+      "slug": "cms-orbit-carousel",
+      "url": "https://www.framer.com/marketplace/components/cms-orbit-carousel/",
+      "title": "CMS Orbit Carousel",
+      "creator": "Oddframe",
+      "rank": 64,
+      "tag": "studio-orbit",
+      "description": "Spin a circular arrangement of media in perspective to bring a selection forward."
+    },
+    {
+      "slug": "logo-preloader",
+      "url": "https://www.framer.com/marketplace/components/logo-preloader/",
+      "title": "Logo Preloader",
+      "creator": "Brett Jackson",
+      "rank": 66,
+      "tag": "studio-intro",
+      "description": "Reveal a wordmark, hold it briefly and lift the cover from the first image."
+    },
+    {
+      "slug": "3d-runway-carousel",
+      "url": "https://www.framer.com/marketplace/components/3d-runway-carousel/",
+      "title": "3D Runway Carousel",
+      "creator": "Muthu V",
+      "rank": 67,
+      "tag": "studio-runway",
+      "description": "Send images from a distant vanishing point toward both edges of a perspective tunnel."
+    },
+    {
+      "slug": "scroll-sync-showcase",
+      "url": "https://www.framer.com/marketplace/components/scroll-sync-showcase/",
+      "title": "Scroll Sync Showcase",
+      "creator": "Click",
+      "rank": 68,
+      "tag": "studio-sync",
+      "description": "Keep one illustration fixed while adjacent copy scrolls through chapters."
+    },
+    {
+      "slug": "bento-gallery",
+      "url": "https://www.framer.com/marketplace/components/bento-gallery/",
+      "title": "Bento Gallery",
+      "creator": "yahya",
+      "rank": 70,
+      "tag": "studio-bento",
+      "description": "Build an editorial mosaic from explicit row and column spans."
+    },
+    {
+      "slug": "cursor-dot-trail",
+      "url": "https://www.framer.com/marketplace/components/cursor-dot-trail/",
+      "title": "Cursor Dot Trail",
+      "creator": "Helder Vilela",
+      "rank": 71,
+      "tag": "studio-trail",
+      "description": "Trail a pointer with a shrinking chain of dots that changes shape over links."
     }
-  ]
+  ],
+  "secondCapturedUTC": "2026-12-18T05:23Z"
 }

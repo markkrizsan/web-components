@@ -1,6 +1,6 @@
-# STUDIO OS · Trending 25
+# STUDIO OS · Trending 50
 
-[Framer Trending](https://www.framer.com/marketplace/components/) sampled 2026-12-18T05:17Z. The order is a snapshot. All 25 URLs, tags and descriptions are distinct. Similar techniques stay separate where they solve different interaction problems.
+[Framer Trending](https://www.framer.com/marketplace/components/) sampled 2026-12-18T05:17Z and 2026-12-18T05:23Z. [New additions](#second-collection) · [Selection audit](SELECTION.md). Gaps in source ranks reflect skipped overlaps. All 50 URLs, tags and descriptions are distinct. Similar techniques stay separate where they solve different interaction problems.
 
 **Try it** · Download this repository, open index.html and choose a component. Select several, change their order and export a standalone HTML composition. Samples use generated Squall imagery from STUDIO OS. Replace these examples and the placeholder destinations before shipping.
 
@@ -38,6 +38,45 @@
 | 24 | [PDF Flip Reader](https://www.framer.com/marketplace/components/pdf-flip-reader/) | Oddframe | `studio-reader` | Navigate and zoom individual page images or open a direct PDF in a native viewer. |
 | 25 | [Motion Text FX](https://www.framer.com/marketplace/components/motion-text-fx/) | Daniel Ahmadi | `studio-motion` | Cycle phrases with animated typography. Keep the main proposition in static copy. |
 
+## Second collection
+
+![Second collection in source order](media/second.jpg)
+
+| Rank | Reference | Creator | Element | When to use it |
+|---:|---|---|---|---|
+| 26 | [Lenis](https://www.framer.com/marketplace/components/lenis/) | darkroom.engineering | `studio-smooth` | Jump between chapters with smooth anchor scrolling and a reading progress meter. |
+| 27 | [Push Menu Navigation](https://www.framer.com/marketplace/components/push-menu-navigation/) | Daniyal Habib | `studio-push` | Slide the content aside to expose a side menu without covering the current page. |
+| 30 | [Scroll Cards](https://www.framer.com/marketplace/components/scroll-cards/) | Ayush Apte | `studio-story` | Pin one message while incoming cards take its place as the visitor scrolls. |
+| 32 | [Pocket Pet](https://www.framer.com/marketplace/components/pocket-pet/) | Orion Studio | `studio-pet` | Give a small character pointer tracking and a playful click response. |
+| 33 | [Theme-Aware 3D Model](https://www.framer.com/marketplace/components/theme-aware-3d-model/) | Blue Jackson | `studio-model` | Orbit and zoom a lit 3D mesh that adapts to light and dark themes. |
+| 34 | [Auto Scroll Carouse](https://www.framer.com/marketplace/components/auto-scroll-carouse/) | Quzmo Studios ™ | `studio-film` | Scrub a horizontal filmstrip with scroll progress instead of paging through slides. |
+| 37 | [Interactive Halftone](https://www.framer.com/marketplace/components/interactive-halftone/) | Saadat Ali | `studio-halftone` | Turn image luminance into a dot relief with pointer-driven depth. |
+| 41 | [3D Rolodex Carousel](https://www.framer.com/marketplace/components/3d-rolodex-carousel/) | Josep de Villaret Pons i Mataró | `studio-rolodex` | Flip through an upright file of indexed cards around a bottom hinge. |
+| 42 | [3D Fisheye Gallery](https://www.framer.com/marketplace/components/3d-fisheye-gallery/) | Ameva | `studio-fisheye` | Explore a tiled media wall through a distorting lens. |
+| 43 | [GalleryStack](https://www.framer.com/marketplace/components/gallerystack/) | Devique Studio | `studio-shuffle` | Send the top photo to the back of a loose stack with a click. |
+| 44 | [Dynamic Masonry CMS](https://www.framer.com/marketplace/components/dynamic-masonry-cms/) | Oddframe | `studio-masonry` | Pack varied image proportions into balanced columns without cropping every tile alike. |
+| 46 | [Veylith](https://www.framer.com/marketplace/components/veylith/) | Gennady Muzych | `studio-cutout` | Change a full-bleed photograph through a curved wipe with a matching cutout caption card. |
+| 47 | [Video Slide Show](https://www.framer.com/marketplace/components/video-slide-show/) | Dean Ira | `studio-reels` | Browse short portrait videos and control playback of the active clip. |
+| 48 | [Dithering Hover](https://www.framer.com/marketplace/components/dithering-hover/) | anavy | `studio-dither` | Sweep an ordered dither across a photograph under the pointer. |
+| 50 | [Eye Follow Button](https://www.framer.com/marketplace/components/eye-follow-button/) | Aathif Thajudeen | `studio-eyes` | Guide attention with a pair of eyes that follow the pointer inside an action link. |
+| 51 | [Lanyard Pass](https://www.framer.com/marketplace/components/lanyard-pass/) | BuiltByKern | `studio-pass` | Drag a hanging credential and release it to see it swing and settle. |
+| 52 | [CrumpledPaper Reveal](https://www.framer.com/marketplace/components/crumpledpaper-reveal/) | Matt | `studio-crumple` | Unfold a photograph from a compact paper shape. |
+| 58 | [Prism Service Card](https://www.framer.com/marketplace/components/prism-service-card/) | Frame Native | `studio-prism` | Rotate strips of a service tile together to reveal its reverse face. |
+| 63 | [Scaling Square Grid](https://www.framer.com/marketplace/components/scaling-square-grid/) | Adam Thelet | `studio-squares` | Lay a responsive square construction grid behind a composition, with adjustable columns. |
+| 64 | [CMS Orbit Carousel](https://www.framer.com/marketplace/components/cms-orbit-carousel/) | Oddframe | `studio-orbit` | Spin a circular arrangement of media in perspective to bring a selection forward. |
+| 66 | [Logo Preloader](https://www.framer.com/marketplace/components/logo-preloader/) | Brett Jackson | `studio-intro` | Reveal a wordmark, hold it briefly and lift the cover from the first image. |
+| 67 | [3D Runway Carousel](https://www.framer.com/marketplace/components/3d-runway-carousel/) | Muthu V | `studio-runway` | Send images from a distant vanishing point toward both edges of a perspective tunnel. |
+| 68 | [Scroll Sync Showcase](https://www.framer.com/marketplace/components/scroll-sync-showcase/) | Click | `studio-sync` | Keep one illustration fixed while adjacent copy scrolls through chapters. |
+| 70 | [Bento Gallery](https://www.framer.com/marketplace/components/bento-gallery/) | yahya | `studio-bento` | Build an editorial mosaic from explicit row and column spans. |
+| 71 | [Cursor Dot Trail](https://www.framer.com/marketplace/components/cursor-dot-trail/) | Helder Vilela | `studio-trail` | Trail a pointer with a shrinking chain of dots that changes shape over links. |
+
+### Second collection controls
+
+- Supply item.video with a playable MP4 or WebM URL for studio-reels. The demo falls back to posters. Use same-origin or data URL images for the halftone and dither canvases.
+- studio-model takes items[0].mesh with vertices as XYZ triples and faces as zero-based index triples. It uses a small canvas triangle renderer and includes an original torus. Convert assets first if using GLB or USDZ.
+- Set columns on studio-squares. Pass numeric cols and rows of 1 or 2 on each studio-bento item. Use label for the intro wordmark. Put child content inside studio-push or studio-trail to replace default content.
+- These are independent browser interpretations. Chapter jumps use native scroll behavior within a panel. The mascot, lanyard, paper fold and lens use lightweight illustrations, transforms or physics. They do not include the original packages, exact shaders, Framer data bindings or third-party code.
+
 ## Use
 
 Load [studio.js](studio.js) once. No framework or package installation is needed in the browser. Create elements by tag. Supply a trusted array through the items attribute using JSON.stringify. Set attributes before appending to avoid intermediate renders. Repeat with another tag to mix components. Relative media paths resolve against your page.
@@ -71,4 +110,4 @@ Use label for short titles, a sentence on studio-reveal or pipe-separated phrase
 
 ## Maintenance
 
-catalog.json records source order, attribution, lookup tags and selection guidance. Edit the five source modules and run node build.cjs to regenerate studio.js, README.md, index.html and CHATGPT.txt. Run node test.cjs with Playwright and Chrome available. Run node visual-index.cjs with the printed screenshot directory to refresh the visual index. Keep this snapshot stable when adding new collections.
+catalog.json records source order, attribution, lookup tags and selection guidance. Edit the source modules and run node build.cjs to regenerate studio.js, README.md, index.html and CHATGPT.txt. Run node test.cjs with Playwright and Chrome available. Run node visual-index.cjs with the printed screenshot directory to refresh the visual index. Keep this snapshot stable when adding new collections.
