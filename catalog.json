@@ -1,0 +1,231 @@
+{
+  "source": "https://www.framer.com/marketplace/components/",
+  "capturedUTC": "2026-12-18T05:17Z",
+  "entries": [
+    {
+      "slug": "scroll-card-stack",
+      "url": "https://www.framer.com/marketplace/components/scroll-card-stack/",
+      "title": "Scroll Card Stack",
+      "creator": "Struxent",
+      "rank": 1,
+      "tag": "studio-stack",
+      "description": "Reveal a sequence of sticky image cards as the reader scrolls. Use for a process or package breakdown."
+    },
+    {
+      "slug": "folder-stack-reveal",
+      "url": "https://www.framer.com/marketplace/components/folder-stack-reveal/",
+      "title": "Folder Stack Reveal",
+      "creator": "Kaisa A",
+      "rank": 2,
+      "tag": "studio-folder",
+      "description": "Open a folder to fan out project thumbnails. Use for a compact case study index."
+    },
+    {
+      "slug": "peelable-stickers",
+      "url": "https://www.framer.com/marketplace/components/peelable-stickers/",
+      "title": "Peelable Stickers",
+      "creator": "Matt",
+      "rank": 3,
+      "tag": "studio-stickers",
+      "description": "Peel and drag an image across a board. Use for playful identity details."
+    },
+    {
+      "slug": "cms-arcflow-gallery",
+      "url": "https://www.framer.com/marketplace/components/cms-arcflow-gallery/",
+      "title": "CMS Arcflow Gallery",
+      "creator": "Oddframe",
+      "rank": 4,
+      "tag": "studio-arcflow",
+      "description": "Step through an arc of tilted photos. The active photo stands upright in the center."
+    },
+    {
+      "slug": "gallery-grid",
+      "url": "https://www.framer.com/marketplace/components/gallery-grid/",
+      "title": "Gallery Grid",
+      "creator": "Tamás Péter",
+      "rank": 5,
+      "tag": "studio-grid",
+      "description": "Filter photographs by group and inspect a selection in a keyboard-controlled lightbox."
+    },
+    {
+      "slug": "expand-image-cards",
+      "url": "https://www.framer.com/marketplace/components/expand-image-cards/",
+      "title": "Expand Image Cards",
+      "creator": "felix strobel",
+      "rank": 6,
+      "tag": "studio-paths",
+      "description": "Expand an audience card to reveal its description and destination. Use for choosing a path."
+    },
+    {
+      "slug": "interactivebook",
+      "url": "https://www.framer.com/marketplace/components/interactivebook/",
+      "title": "3D Flipping Book",
+      "creator": "astitva arora",
+      "rank": 7,
+      "tag": "studio-flip",
+      "description": "Turn a single image page with 3D rotation. Good for a small product preview."
+    },
+    {
+      "slug": "modern-timeline",
+      "url": "https://www.framer.com/marketplace/components/modern-timeline/",
+      "title": "Modern Timeline",
+      "creator": "Design Foundry",
+      "rank": 8,
+      "tag": "studio-timeline",
+      "description": "Follow dated milestones down a vertical line. Use for project histories."
+    },
+    {
+      "slug": "highlight-carousel",
+      "url": "https://www.framer.com/marketplace/components/highlight-carousel/",
+      "title": "Highlight Carousel",
+      "creator": "Marin de Vanssay",
+      "rank": 9,
+      "tag": "studio-highlight",
+      "description": "Click a narrow project panel to widen it while keeping its neighbors visible."
+    },
+    {
+      "slug": "floating-pill-nav",
+      "url": "https://www.framer.com/marketplace/components/floating-pill-nav/",
+      "title": "Floating Pill Nav",
+      "creator": "Omer Mirza",
+      "rank": 10,
+      "tag": "studio-pill",
+      "description": "Select a destination in a compact pill with a moving active marker."
+    },
+    {
+      "slug": "3d-book-flip",
+      "url": "https://www.framer.com/marketplace/components/3d-book-flip/",
+      "title": "3D Book Flip",
+      "creator": "Soyeb",
+      "rank": 11,
+      "tag": "studio-spread",
+      "description": "Turn two-page editorial spreads at the spine. Use paired images from a lookbook."
+    },
+    {
+      "slug": "focus-carousel-pro",
+      "url": "https://www.framer.com/marketplace/components/focus-carousel-pro/",
+      "title": "Focus Carousel Pro",
+      "creator": "Interface Studio",
+      "rank": 12,
+      "tag": "studio-focus",
+      "description": "Keep one image dominant while receding side panels hint at adjacent work."
+    },
+    {
+      "slug": "modern-navbar",
+      "url": "https://www.framer.com/marketplace/components/modern-navbar/",
+      "title": "Modern Navbar",
+      "creator": "Kumar SK",
+      "rank": 13,
+      "tag": "studio-navbar",
+      "description": "Collapse a horizontal link list into a mobile menu for site navigation."
+    },
+    {
+      "slug": "curved-carrousel",
+      "url": "https://www.framer.com/marketplace/components/curved-carrousel/",
+      "title": "Curved Carrousel",
+      "creator": "Framer",
+      "rank": 14,
+      "tag": "studio-curve",
+      "description": "Drag a continuous curved strip rather than stepping through a centered index."
+    },
+    {
+      "slug": "cms-vertical-gallery",
+      "url": "https://www.framer.com/marketplace/components/cms-vertical-gallery/",
+      "title": "CMS Vertical Gallery",
+      "creator": "Axis Supply",
+      "rank": 15,
+      "tag": "studio-vertical",
+      "description": "Scroll through portrait images that change scale as they pass the center."
+    },
+    {
+      "slug": "revealtextonscroll",
+      "url": "https://www.framer.com/marketplace/components/revealtextonscroll/",
+      "title": "Reveal Text On Scroll",
+      "creator": "Ali Themes",
+      "rank": 16,
+      "tag": "studio-reveal",
+      "description": "Reveal words progressively with scroll position. Use for one short statement."
+    },
+    {
+      "slug": "depth-blur-carousel",
+      "url": "https://www.framer.com/marketplace/components/depth-blur-carousel/",
+      "title": "Depth Image Carousal",
+      "creator": "Saadat Ali",
+      "rank": 17,
+      "tag": "studio-depth",
+      "description": "Separate the foreground image from softened background cards with depth blur."
+    },
+    {
+      "slug": "dot-grid-background",
+      "url": "https://www.framer.com/marketplace/components/dot-grid-background/",
+      "title": "Dot Grid Background",
+      "creator": "Aakash Mangla",
+      "rank": 18,
+      "tag": "studio-dots",
+      "description": "Displace a field of dots around the pointer. Use as a quiet interactive surface."
+    },
+    {
+      "slug": "dotmark",
+      "url": "https://www.framer.com/marketplace/components/dotmark/",
+      "title": "Dotmark",
+      "creator": "KOJA Studios",
+      "rank": 19,
+      "tag": "studio-dotmark",
+      "description": "Render a wordmark as a field of dots. Use a short brand name."
+    },
+    {
+      "slug": "cms-slider-pro",
+      "url": "https://www.framer.com/marketplace/components/cms-slider-pro/",
+      "title": "CMS Slider Pro",
+      "creator": "Sanna Granqvist",
+      "rank": 20,
+      "tag": "studio-slider",
+      "description": "Browse multiple items per view in a horizontal media rail."
+    },
+    {
+      "slug": "playful-footer",
+      "url": "https://www.framer.com/marketplace/components/playful-footer/",
+      "title": "Playful Footer",
+      "creator": "Struxent",
+      "rank": 21,
+      "tag": "studio-footer",
+      "description": "Nudge an illustrated footer with the pointer while retaining ordinary navigation."
+    },
+    {
+      "slug": "interactive-pattern",
+      "url": "https://www.framer.com/marketplace/components/interactive-pattern/",
+      "title": "Interactive Pattern",
+      "creator": "Michael Slotta",
+      "rank": 22,
+      "tag": "studio-pattern",
+      "description": "Activate cells of a repeating graphic grid with the pointer."
+    },
+    {
+      "slug": "liquid-glass-buttons",
+      "url": "https://www.framer.com/marketplace/components/liquid-glass-buttons/",
+      "title": "Liquid Glass Buttons",
+      "creator": "Matt",
+      "rank": 23,
+      "tag": "studio-glass",
+      "description": "Use a translucent, illuminated action link over a contrasting background."
+    },
+    {
+      "slug": "pdf-flip-reader",
+      "url": "https://www.framer.com/marketplace/components/pdf-flip-reader/",
+      "title": "PDF Flip Reader",
+      "creator": "Oddframe",
+      "rank": 24,
+      "tag": "studio-reader",
+      "description": "Navigate and zoom individual page images or open a direct PDF in a native viewer."
+    },
+    {
+      "slug": "motion-text-fx",
+      "url": "https://www.framer.com/marketplace/components/motion-text-fx/",
+      "title": "Motion Text FX",
+      "creator": "Daniel Ahmadi",
+      "rank": 25,
+      "tag": "studio-motion",
+      "description": "Cycle phrases with animated typography. Keep the main proposition in static copy."
+    }
+  ]
+}
