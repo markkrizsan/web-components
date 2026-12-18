@@ -12,9 +12,9 @@ console.log(dir)
  const errors=[]
  p.on('pageerror',e=>errors.push(e.stack.slice(0,240)))
  await p.goto(pathToFileURL(path.resolve(__dirname,'index.html')).href)
- assert.equal(await p.locator('aside nav button').count(),50,errors.join())
+ assert.equal(await p.locator('aside nav button').count(),51,errors.join())
  await p.click('#recent')
- assert.equal(await p.locator('aside nav button').count(),25)
+ assert.equal(await p.locator('aside nav button').count(),26)
  await p.click('#recent')
  for(const {rank:n,tag} of entries){
  await p.locator('aside nav button').nth(entries.findIndex(x=>x.rank===n)).click()
@@ -48,7 +48,8 @@ console.log(dir)
  if(n===23){await pick('a').hover();assert(await pick('a').evaluate(e=>e.style.transform))}
  if(n===24){await c.getByText('Next').click();await click('[aria-label="Zoom in"]');assert.match(await out(),/2 .*125%/)}
  if(n===25){await click('button');assert.equal(await c.locator('span').nth(1).evaluate(e=>e.style.visibility),'visible')}
- if(n>25)await require('./second-test.cjs')(n,c,p)
+ if(n===72){await c.locator('button.toggle').click();await c.locator('.scene.open').waitFor();assert.equal(await c.locator('.link').count(),4);await p.keyboard.press('Escape');await c.locator('.scene:not(.open)').waitFor()}
+ if(n>25&&n<72)await require('./second-test.cjs')(n,c,p)
  if([4,9,18,33,70].includes(n))await p.click('#add')
  console.log(n)
  }

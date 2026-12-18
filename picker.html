@@ -1,5 +1,5 @@
 <!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
-<title>Trending 50 · STUDIO OS</title>
+<title>Trending 51 · STUDIO OS</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#1b231d;background:#f4f2eb;font:15px/1.5 system-ui}main{display:grid;grid-template-columns:320px minmax(0,1fr);height:100dvh}
 aside,section{padding:22px;overflow:auto}aside{border-right:1px solid #ccc9be}small{font:12px monospace;letter-spacing:.12em}
@@ -9,7 +9,7 @@ h1{font:clamp(36px,5vw,82px)/1 Georgia;letter-spacing:-.055em;margin:20px 0}foot
 #stage{display:grid;gap:24px;margin:25px auto}#stage>*{min-width:0}#queue{display:flex;flex-wrap:wrap;gap:6px}button:disabled{opacity:.5}
 @media(max-width:760px){main{display:block;height:auto}aside{height:220px;border-bottom:1px solid #bbb}section{overflow:visible;padding:16px}}
 </style>
-<main><aside><small>STUDIO OS / TRENDING 50</small><input type=search aria-label="Filter components" placeholder="Search by name or purpose"><button id=recent aria-pressed=false>New 25 only</button><nav></nav></aside>
+<main><aside><small>STUDIO OS / TRENDING 51</small><input type=search aria-label="Filter components" placeholder="Search by name or purpose"><button id=recent aria-pressed=false>New additions only</button><nav></nav></aside>
 <section><small id=credit></small><h1></h1><p></p><footer><button id=add></button><button id=show>Preview mix</button><button id=export>Export mix</button><a target=_blank rel=noopener>Framer listing ↗</a></footer>
 <div id=queue></div><div id=stage></div></section></main>
 <script src="studio.js"></script>
@@ -17,7 +17,7 @@ h1{font:clamp(36px,5vw,82px)/1 Georgia;letter-spacing:-.055em;margin:20px 0}foot
 const catalog=/*DATA*/,photos=/*PHOTOS*/
 const $=s=>document.querySelector(s)
 const items=['Coast','Headwind','Detail','Shelter','Tide'].map((title,i)=>({title,alt:['A person on a dark shore','Portrait under a red hood','Red fabric detail'][i%3],src:photos[i%3],group:i%2?'People':'Studies',href:'#work',description:['A study of scale at the waterline.','Portraits from the North Atlantic.','Weatherproof materials up close.'][i%3]}))
-let recent=false,current=catalog[25],mix=[],preview=false
+let recent=false,current=catalog[50],mix=[],preview=false
 function button(text,fn){const b=document.createElement('button');b.textContent=text;b.onclick=fn;return b}
 function element(x){
  const el=document.createElement(x.tag)

@@ -1,6 +1,6 @@
-# STUDIO OS · Trending 50
+# STUDIO OS · Trending 51
 
-[Framer Trending](https://www.framer.com/marketplace/components/) sampled 2026-12-18T05:17Z and 2026-12-18T05:23Z. [New additions](#second-collection) · [Selection audit](SELECTION.md). Gaps in source ranks reflect skipped overlaps. All 50 URLs, tags and descriptions are distinct. Similar techniques stay separate where they solve different interaction problems.
+[Framer Trending](https://www.framer.com/marketplace/components/) sampled 2026-12-18T05:17Z and 2026-12-18T05:23Z. [New additions](#second-collection) · [Selection audit](SELECTION.md). Gaps in source ranks reflect skipped overlaps. All 51 URLs, tags and descriptions are distinct. Similar techniques stay separate where they solve different interaction problems.
 
 **Try it** · Download this repository, open index.html and choose a component. Select several, change their order and export a standalone HTML composition. Samples use generated Squall imagery from STUDIO OS. Replace these examples and the placeholder destinations before shipping.
 
@@ -38,6 +38,12 @@
 | 24 | [PDF Flip Reader](https://www.framer.com/marketplace/components/pdf-flip-reader/) | Oddframe | `studio-reader` | Navigate and zoom individual page images or open a direct PDF in a native viewer. |
 | 25 | [Motion Text FX](https://www.framer.com/marketplace/components/motion-text-fx/) | Daniel Ahmadi | `studio-motion` | Cycle phrases with animated typography. Keep the main proposition in static copy. |
 
+## Third collection
+
+### Rank 72 · Motion Overlay Menu
+
+[Framer reference](https://www.framer.com/marketplace/components/motion-overlay-menu/) · [Live preview](https://motion-overlay-menu.framer.website). The preview was captured open and closed at 1440 × 900. This is an original implementation of the visible capsule header, dark menu state, numbered oversized links and footer. Exact parity is pending detailed visual matching.
+
 ## Second collection
 
 ![Second collection in source order](media/second.jpg)
@@ -69,6 +75,10 @@
 | 68 | [Scroll Sync Showcase](https://www.framer.com/marketplace/components/scroll-sync-showcase/) | Click | `studio-sync` | Keep one illustration fixed while adjacent copy scrolls through chapters. |
 | 70 | [Bento Gallery](https://www.framer.com/marketplace/components/bento-gallery/) | yahya | `studio-bento` | Build an editorial mosaic from explicit row and column spans. |
 | 71 | [Cursor Dot Trail](https://www.framer.com/marketplace/components/cursor-dot-trail/) | Helder Vilela | `studio-trail` | Trail a pointer with a shrinking chain of dots that changes shape over links. |
+
+### Rank 72 visual comparison
+
+See [rank72-reference.cjs](rank72-reference.cjs) for the live preview comparison and [rank72.js](rank72.js) for the recreation. Link geometry is checked at 1440 × 900.
 
 ### Second collection controls
 

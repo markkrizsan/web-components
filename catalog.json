@@ -451,6 +451,15 @@
       "rank": 71,
       "tag": "studio-trail",
       "description": "Trail a pointer with a shrinking chain of dots that changes shape over links."
+    },
+    {
+      "slug": "motion-overlay-menu",
+      "url": "https://www.framer.com/marketplace/components/motion-overlay-menu/",
+      "title": "Motion Overlay Menu",
+      "creator": "Matt",
+      "rank": 72,
+      "tag": "studio-motion-overlay-menu",
+      "description": "Open a full-screen navigation from a floating capsule. Numbered oversized links rise into focus over a dark field."
     }
   ],
   "secondCapturedUTC": "2026-12-18T05:23Z"
